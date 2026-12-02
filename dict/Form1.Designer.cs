@@ -44,6 +44,7 @@
             btnDel = new Button();
             btnClear = new Button();
             btnSave = new Button();
+            textBox1 = new TextBox();
             tblInputs = new TableLayoutPanel();
             lblEn = new Label();
             txtEn = new TextBox();
@@ -53,7 +54,6 @@
             txtRu = new TextBox();
             statusStrip = new StatusStrip();
             lblStatus = new ToolStripStatusLabel();
-            textBox1 = new TextBox();
             tblTop.SuspendLayout();
             tblCenter.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)gridWords).BeginInit();
@@ -404,6 +404,16 @@
             btnSave.Text = "💾  Санах";
             btnSave.UseVisualStyleBackColor = false;
             // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(960, 7);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(241, 43);
+            textBox1.TabIndex = 6;
+            textBox1.Text = "Тухай Ихбаяр";
+            textBox1.TextAlign = HorizontalAlignment.Center;
+            textBox1.TextChanged += textBox1_TextChanged;
+            // 
             // tblInputs
             // 
             tblInputs.ColumnCount = 6;
@@ -505,16 +515,6 @@
             lblStatus.Name = "lblStatus";
             lblStatus.Size = new Size(269, 32);
             lblStatus.Text = "Нийт: 10 үг · Санасан: 0";
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(960, 7);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(241, 43);
-            textBox1.TabIndex = 6;
-            textBox1.Text = "Тухай Ихбаяр";
-            textBox1.TextAlign = HorizontalAlignment.Center;
-            textBox1.TextChanged += textBox1_TextChanged;
             // 
             // Form1
             // 

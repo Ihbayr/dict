@@ -27,6 +27,12 @@
         }
         "Entry"
         {
+        "MsmKey" = "8:_78A90BAEB2BE45EE95B7A71EFD8EA2F1"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
         "MsmKey" = "8:_C8DA2AE8D8AA407AB139D83FC2FC8D99"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
@@ -49,6 +55,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
         "Release"
         {
@@ -65,6 +79,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
     }
     "Deployable"
@@ -102,6 +124,26 @@
             "TargetName" = "8:saved.db"
             "Tag" = "8:"
             "Folder" = "8:_E7212271960745AF8850DE2BFA539959"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_78A90BAEB2BE45EE95B7A71EFD8EA2F1"
+            {
+            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\3700471-book-books-education-library-literature-reading-study_108741.ico"
+            "TargetName" = "8:3700471-book-books-education-library-literature-reading-study_108741.ico"
+            "Tag" = "8:"
+            "Folder" = "8:_95DDFFBC34ED41F78E530B9DF1E54C90"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -324,7 +366,7 @@
             "Target" = "8:_3BCC1EC77DA549D192496B91C53F9E04"
             "Folder" = "8:_95DDFFBC34ED41F78E530B9DF1E54C90"
             "WorkingFolder" = "8:_E7212271960745AF8850DE2BFA539959"
-            "Icon" = "8:"
+            "Icon" = "8:_78A90BAEB2BE45EE95B7A71EFD8EA2F1"
             "Feature" = "8:"
             }
             "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_A877DC1E45814AC5A97E4638485E1D81"

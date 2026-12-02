@@ -53,6 +53,7 @@
             txtRu = new TextBox();
             statusStrip = new StatusStrip();
             lblStatus = new ToolStripStatusLabel();
+            textBox1 = new TextBox();
             tblTop.SuspendLayout();
             tblCenter.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)gridWords).BeginInit();
@@ -313,6 +314,7 @@
             flowButtons.Controls.Add(btnDel);
             flowButtons.Controls.Add(btnClear);
             flowButtons.Controls.Add(btnSave);
+            flowButtons.Controls.Add(textBox1);
             flowButtons.Dock = DockStyle.Fill;
             flowButtons.Location = new Point(0, 56);
             flowButtons.Name = "flowButtons";
@@ -504,6 +506,16 @@
             lblStatus.Size = new Size(269, 32);
             lblStatus.Text = "Нийт: 10 үг · Санасан: 0";
             // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(960, 7);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(241, 43);
+            textBox1.TabIndex = 6;
+            textBox1.Text = "Тухай Ихбаяр";
+            textBox1.TextAlign = HorizontalAlignment.Center;
+            textBox1.TextChanged += textBox1_TextChanged;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(192F, 192F);
@@ -529,6 +541,7 @@
             ((System.ComponentModel.ISupportInitialize)gridSaved).EndInit();
             pnlBottom.ResumeLayout(false);
             flowButtons.ResumeLayout(false);
+            flowButtons.PerformLayout();
             tblInputs.ResumeLayout(false);
             tblInputs.PerformLayout();
             statusStrip.ResumeLayout(false);
@@ -570,5 +583,6 @@
         private System.Windows.Forms.TextBox txtRu;
         private System.Windows.Forms.StatusStrip statusStrip;
         private System.Windows.Forms.ToolStripStatusLabel lblStatus;
+        private TextBox textBox1;
     }
 }

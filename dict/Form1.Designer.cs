@@ -21,6 +21,7 @@
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             tblTop = new TableLayoutPanel();
             lblSearch = new Label();
             txtSearch = new TextBox();
@@ -212,6 +213,7 @@
             gridWords.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             gridWords.Size = new Size(894, 462);
             gridWords.TabIndex = 0;
+            gridWords.CellContentClick += gridWords_CellContentClick;
             // 
             // colNo
             // 
@@ -513,10 +515,12 @@
             Controls.Add(statusStrip);
             Controls.Add(tblTop);
             Font = new Font("Segoe UI", 10F);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             MinimumSize = new Size(780, 520);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Гурван хэлний толь бичиг";
+            Load += Form1_Load;
             tblTop.ResumeLayout(false);
             tblTop.PerformLayout();
             tblCenter.ResumeLayout(false);

@@ -82,6 +82,16 @@
         {
             "LaunchCondition"
             {
+                "{A06ECF26-33A3-4562-8140-9B0E340D4F24}:_07E445F6233641A0922D1BDD0DDA32C9"
+                {
+                "Name" = "8:.NET Core"
+                "Message" = "8:[VSDNETCOREMSG]"
+                "AllowLaterVersions" = "11:FALSE"
+                "InstallUrl" = "8:https://dotnet.microsoft.com/download/dotnet-core/[NetCoreVerMajorDotMinor]"
+                "IsNETCore" = "11:TRUE"
+                "Architecture" = "2:0"
+                "Runtime" = "2:0"
+                }
             }
         }
         "File"
@@ -181,20 +191,20 @@
         "Product"
         {
         "Name" = "8:Microsoft Visual Studio"
-        "ProductName" = "8:dictsetup"
-        "ProductCode" = "8:{0959B6AD-AF90-4819-B9FA-2721253E4224}"
-        "PackageCode" = "8:{1C4AFB35-57D6-4216-BDAF-A8D3E623DC40}"
+        "ProductName" = "8:toli bichig"
+        "ProductCode" = "8:{B03D27D9-22CD-4698-971D-C56CC6398626}"
+        "PackageCode" = "8:{F36E9744-6CAF-4E43-BB04-9C443B7548BB}"
         "UpgradeCode" = "8:{48E5974E-1064-4F1E-9DE0-D4B86CD1D156}"
         "AspNetVersion" = "8:"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
-        "ProductVersion" = "8:1.0.0"
-        "Manufacturer" = "8:hsdg"
+        "ProductVersion" = "8:1.0.1"
+        "Manufacturer" = "8:mubis"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
-        "Title" = "8:dictsetup"
+        "Title" = "8:toli bichig suulgah"
         "Subject" = "8:"
         "ARPCONTACT" = "8:ihee"
         "Keywords" = "8:"
